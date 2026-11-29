@@ -36,8 +36,8 @@
 ## 使ってきた技術
 
 - 分析・機械学習：Python（pandas, NumPy, scikit-learn, UMAP, HDBSCAN, leidenalg, EconML, SHAP）、OpenAI API
-- データ基盤：dbt Core, BigQuery, Looker Studio, SQL
-- 可視化：Tableau
+- データ基盤：dbt Core, BigQuery, SQL
+- 可視化：Tableau, Looker Studio
 - 開発：Java／Spring Boot, JavaScript／React, Go, PostgreSQL, Docker
 - 資格：統計検定 準1級
 
