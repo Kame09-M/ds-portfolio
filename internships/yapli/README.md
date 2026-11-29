@@ -9,5 +9,5 @@ dbt Core と BigQuery を使い、データを3層に分けて加工するELTを
 
 ## 補足
 
-- 取り組みの一部は、ヤプリのテックブログで記事になっています
+- 取り組みの一部は、ヤプリのテックブログで記事になっています：<https://tech.yappli.io/entry/ds-intern-dbt-yappli-live-monitor>
 - 社内データを扱ったため、コードは掲載していません

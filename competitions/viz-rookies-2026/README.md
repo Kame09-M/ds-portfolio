@@ -2,6 +2,8 @@
 
 Tableauを用いたデータ可視化コンテストです。2名のチームで参加し、優勝しました。
 
+私の担当は、分析、データ加工、可視化でした。
+
 - 作品（Tableau Public）：<https://public.tableau.com/app/profile/.69456570/vizzes>
 - 分析コード：[Kame09-M/viz_rookies](https://github.com/Kame09-M/viz_rookies)
 
