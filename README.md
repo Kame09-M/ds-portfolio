@@ -25,7 +25,7 @@
 | 統合の基準線を公開データで決める | 現在の研究の一部。判断用LLMの6段の採点と、公開データ AFS での基準線の決め方（テスト付き） | [code/merge-threshold](code/merge-threshold/README.md) |
 | 多言語の同一Claim検索 | 富士通のインターンシップで行った、公開データでの埋め込みモデルの比較 | [code/claim-retrieval](code/claim-retrieval/README.md) |
 | 論文翻訳支援アプリ | 専門用語の説明と要約を備えた、多言語対応の論文翻訳支援アプリ（授業の課題） | [Kame09-M/paper-translator](https://github.com/Kame09-M/paper-translator) |
-| Viz Rookies 2026 の分析コード | 公的統計の加工、転出超過率の計算、Tableau用データの作成 | [Kame09-M/viz_rookies](https://github.com/Kame09-M/viz_rookies) |
+| Viz Rookies 2026 のデータ加工コード | 予選と本番で使った公的統計の加工、転出超過率の計算、Tableau用データの作成 | [Kame09-M/viz_rookies](https://github.com/Kame09-M/viz_rookies) |
 
 次のものは、コードを載せていません。
 
