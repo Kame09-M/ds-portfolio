@@ -1,1 +1,7 @@
 .DS_Store
+__pycache__/
+.pytest_cache/
+code/claim-retrieval/cache/
+code/claim-retrieval/results/*
+!code/claim-retrieval/results/.gitkeep
+code/merge-threshold/probs.json

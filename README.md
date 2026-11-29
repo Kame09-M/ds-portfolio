@@ -18,14 +18,19 @@
 
 ## 分析コードについて
 
-読んでもらえるコードは、次の公開リポジトリにあります。
+読んでもらえるコードは、次の場所にあります。
 
-- **Viz Rookies 2026 の分析コード**：[Kame09-M/viz_rookies](https://github.com/Kame09-M/viz_rookies)（公的統計の加工、転出超過率の計算、Tableau用データの作成）
+| コード | 内容 | 場所 |
+|---|---|---|
+| 統合の基準線を公開データで決める | 現在の研究の一部。判断用LLMの6段の採点と、公開データ AFS での基準線の決め方（テスト付き） | [code/merge-threshold](code/merge-threshold/README.md) |
+| 多言語の同一Claim検索 | 富士通のインターンシップで行った、公開データでの埋め込みモデルの比較 | [code/claim-retrieval](code/claim-retrieval/README.md) |
+| 論文翻訳支援アプリ | 専門用語の説明と要約を備えた、多言語対応の論文翻訳支援アプリ（授業の課題） | [Kame09-M/paper-translator](https://github.com/Kame09-M/paper-translator) |
+| Viz Rookies 2026 の分析コード | 公的統計の加工、転出超過率の計算、Tableau用データの作成 | [Kame09-M/viz_rookies](https://github.com/Kame09-M/viz_rookies) |
 
 次のものは、コードを載せていません。
 
-- インターンシップ4社：社内データ・社内システムを扱ったため。ここには、課題の捉え方と進め方だけを書いています
-- 現在の研究：共同研究のデータの公開範囲を確認中のため。手法と評価の設計は [research/current](research/current/README.md) に書いています
+- インターンシップ（ヤプリ・LINEヤフー・Sansan）：社内データ・社内システムを扱ったため。ここには、課題の捉え方と進め方だけを書いています
+- 現在の研究のうち、共同研究のデータを使う部分：データの公開範囲を確認中のため。手法と評価の設計は [research/current](research/current/README.md) に書いています
 - 学部卒業研究：調査データを公開できないため。概要のみです
 
 ## 使ってきた技術
